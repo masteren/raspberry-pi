@@ -55,7 +55,7 @@ Web 服务器是 Raspberry Pi 上的 `python3 -m http.server --cgi 8080`。→ [
 ## 运行环境
 
 - Raspberry Pi（Raspberry Pi OS）
-- Python 3
+- Python 3（作业6 使用的 `http.server --cgi` 只能用到 Python 3.14，3.15 中已移除）
 - RPi.GPIO（Raspberry Pi OS 自带）
 
 部分文件夹额外需要：

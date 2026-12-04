@@ -55,7 +55,7 @@ The web server is `python3 -m http.server --cgi 8080` on the Raspberry Pi. → [
 ## Requirements
 
 - Raspberry Pi (Raspberry Pi OS)
-- Python 3
+- Python 3 (assignment 6 uses `http.server --cgi`, which works up to Python 3.14 and is removed in 3.15)
 - RPi.GPIO (included in Raspberry Pi OS)
 
 Extra packages needed by some folders:
