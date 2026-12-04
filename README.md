@@ -1,5 +1,7 @@
 # Raspberry Pi
 
+**日本語** | [English](README.en.md) | [中文](README.zh-CN.md)
+
 Raspberry Pi で GPIO やセンサーを動かす授業の課題・練習用プログラムです。
 
 ## 課題一覧
