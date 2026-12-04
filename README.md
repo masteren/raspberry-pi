@@ -6,7 +6,7 @@ Raspberry Pi で GPIO やセンサーを動かす授業の課題と練習用プ�
 
 | 課題 | 内容 | フォルダ | 部品 |
 |:---:|---|---|---|
-| 1 | LED を 1 秒ごとに点滅 | [gpio_led_blink](gpio_led_blink/) | LED |
+| 1 | LED を 1 秒ごとに点滅 | [gpio_led_blink](gpio_led_blink/) | LED、抵抗 |
 | 2 | スイッチで LED をオン／オフ（割り込み） | [gpio_button_led_toggle](gpio_button_led_toggle/) | LED、タクトスイッチ |
 | 5 | 温度・湿度を 1 分ごとに CSV に記録 | [ondo](ondo/) | DHT11 |
 | 6 | CSV をグラフにしてブラウザに表示（CGI + matplotlib） | [ondo/web](ondo/web/) | DHT11 |

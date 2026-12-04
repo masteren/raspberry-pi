@@ -6,7 +6,7 @@
 
 | 作业 | 内容 | 文件夹 | 元件 |
 |:---:|---|---|---|
-| 1 | LED 每秒闪烁 | [gpio_led_blink](gpio_led_blink/) | LED |
+| 1 | LED 每秒闪烁 | [gpio_led_blink](gpio_led_blink/) | LED、电阻 |
 | 2 | 用开关切换 LED（中断） | [gpio_button_led_toggle](gpio_button_led_toggle/) | LED、轻触开关 |
 | 5 | 每分钟把温湿度记录到 CSV | [ondo](ondo/) | DHT11 |
 | 6 | 把 CSV 画成图表显示在浏览器（CGI + matplotlib） | [ondo/web](ondo/web/) | DHT11 |
